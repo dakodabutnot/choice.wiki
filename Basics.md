@@ -22,7 +22,7 @@ A branch can have other branches coming off of it, like so:
 
 ```
 => {
-  -> "choice-1", "Choice 1" ~ "Selected choice 1." {
+  -> "choice-1", "Choice 1" ~ {
     -> "choice-2", "Another choice" ~ ["Selected choice 2.", 2];
     -> "choice-3", "Some other choice" ~ ["Selected choice 3.", 3, true];
   }
