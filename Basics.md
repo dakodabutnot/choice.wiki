@@ -35,3 +35,14 @@ In the first example on line 2 we had the simplest example of a branch.
 * `;` - **Required if** the branch returns something or has another branch coming off of it.
 
 In the first example, in plain English, we have a choice named `choice` with a display name of `Choice`, and when that branch is 'selected', we get the string value `"Selected choice 1."`.
+
+Comments can be made within the file using `//`.
+
+```
+1 //A choice file
+2 => {
+3   //A branch
+4   -> "choice", "Choice" ~ "Selected choice 1.";
+5 //End of a choice file
+6 };
+```
