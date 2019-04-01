@@ -8,7 +8,7 @@ The most basic setup of a Choice file is like so:
 3 };
 ```
 
-Your Choice file must start with `=>` and be encased by `{}`. Extra root parameters can also be set using string, boolean and/or number data types.
+Your Choice file must start with `=>` and be encased by `{}` and end with a `;`. Extra root parameters can also be set using string, boolean and/or number data types.
 
 ```
 1 => "extra root parameter" {
