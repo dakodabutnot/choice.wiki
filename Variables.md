@@ -28,8 +28,8 @@ The root of the Choice file can also have variables defined within it, although 
 };
 ```
 
-To access them we use the `here` keyword in one of the three ways which depends on how your variables are defined within your root.
-* `~> true;` The keyword `here` directly translates to `true`.
-* `~> [true, 2];` Add an index indicator after the `here` keyword: `here[1]` directly translates to `2`.
-* `~> {name: "choice"};` Use the `.` to select a specific key. `here.name` directly translates to `"choice"`.
+To access them we use the `root` keyword in one of the three ways which depends on how your variables are defined.
+* `~> true;` The keyword `root` directly translates to `true`.
+* `~> [true, 2];` Add an index indicator after the `here` keyword: `root[1]` directly translates to `2`.
+* `~> {name: "choice"};` Use the `.` to select a specific key. `root.name` directly translates to `"choice"`.
 
