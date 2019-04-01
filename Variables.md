@@ -16,7 +16,7 @@ We can define variables using `~>`, not to be confused with `->` which is to def
 
 These variables can be defined in one of the three different ways shown in the code block above, but only one `~>` can exist per branch. 
 
-_These different ways of defining variables should be taken into consideration when reading the file, since programmatically a getter with **no parameters** would be used for the first method, a getter with **one integer parameter** for the second (representing an index), and a getter with **one string parameter** for the third (representing the key)._
+> _These different ways of defining variables should be taken into consideration when reading the file, since programmatically a getter with **no parameters** would be used for the first method, a getter with **one integer parameter** for the second (representing an index), and a getter with **one string parameter** for the third (representing the key)._
 
 ### Root variables
 
