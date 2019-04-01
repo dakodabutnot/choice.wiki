@@ -18,4 +18,4 @@ Branches built in this way can still utilise all of the functionality of a norma
 ```
 ...but when the branch is 'selected' we move inside of the branch.
 
-> The notion of a branch being 'selected' and how that behaviour is handled is completely up to an interpreter and isn't defined by the file format.
+> The notion of a branch being 'selected' and how that behaviour is handled is completely up to an interpreter and isn't defined by this file format.
