@@ -1,30 +1,35 @@
-Choice uses `.choice` files, which are just renamed `.txt` files.
+Choice uses `.choice` or `.tree` files (treated exactly the same).
 
 The most basic setup of a Choice file is like so:
 
 ```
-=> {
-  -> "choice-1", "Choice 1" ~ "Selected choice 1.";
-};
+1 => {
+2   -> "choice", "Choice" ~ "Selected choice 1.";
+3 };
 ```
-A single '_branch_' takes the format as shown below.
 
-`-> "choice-1", "Choice 1" ~ "Selected choice 1.";`
-
-* `"choice-1"` - Required. The internal name of the branch. Should be **unique**.
-    * `, "Choice 1"` - Optional. Extra space for a second name, usually an English (or whatever language) representation.
-* `~` - Required. Indicates the start of the 'return' section of the branch.
-    * Putting nothing after the `~`, not even a `;`, means that the branch 'returns' nothing.
-* `"Selected choice 1."` - Example of a returned value. You can also return **boolean** `true` `false` values or **number** `42` `4.2f` values. You can return multiple values using an array `[]`. `["value1", false, "value3", 2]`
-* `;` - Required if the branch returns something _or has another branch coming off of it_.
-
-A branch can have other branches coming off of it, like so:
+Your Choice file must start with `=>` and be encased by `{}`. Extra root parameters can also be set using string, boolean and/or number data types.
 
 ```
-=> {
-  -> "choice-1", "Choice 1" ~ {
-    -> "choice-2", "Another choice" ~ ["Selected choice 2.", 2];
-    -> "choice-3", "Some other choice" ~ ["Selected choice 3.", 3, true];
-  }
-};
+1 => "extra root parameter" {
+2   ...
+3 };
 ```
+
+```
+1 => ["string", 42, false, 3.14f] {
+2   ...
+3 };
+```
+
+In the previous example on line 2 we had the simplest example of a branch.
+
+`-> "choice", "Choice" ~ "Selected choice 1.";`
+
+* `"choice"` - **Required**. The internal name of the branch. Should be **unique**. This can be used to specify a branch in the file.
+    * `"Choice"` - **Optional**. Extra space for a human-readable display name. Must be separated by a comma from the internal name.
+* `~` - **Required**. Indicates the start of the 'return' section of the branch. Putting nothing after this, not even a semi colon, means that the branch returns nothing.
+* `"Selected choice 1."` - Example of a returned value, a string in this example.
+* `;` - **Required if** the branch returns something or has another branch coming off of it.
+
+In the previous example, in plain English, we have a choice named `choice` with a display name of `Choice`, and when this branch is 'selected', we get the string value `"Selected choice 1."`.
