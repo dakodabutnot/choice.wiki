@@ -10,6 +10,7 @@ The most basic setup of a Choice file is like so:
 3 };
 ```
 
+### Root
 Your Choice file must start with `=>` and encase the contents with `{}` and end with a `;`. Extra root parameters can also be set using string, boolean and/or number data types.
 
 ```
@@ -23,7 +24,7 @@ Your Choice file must start with `=>` and encase the contents with `{}` and end 
 2   ...
 3 };
 ```
-
+### Make-up of a branch
 In the first example on line 2 we had the simplest example of a branch.
 
 `-> "choice", "Choice" ~ "Selected choice 1.";`
@@ -36,6 +37,8 @@ In the first example on line 2 we had the simplest example of a branch.
 * `;` - **Required** for all expressions except blank branches in selectors (covered later).
 
 In the first example, in plain English, we have a choice named `choice` with a display name of `Choice`, and when that branch is 'selected', we get the string value `"Selected choice 1."`.
+
+### Comments
 
 Comments can be made within the file using `//`.
 
