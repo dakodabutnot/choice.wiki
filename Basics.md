@@ -1,4 +1,4 @@
-Choice uses `.choice` or `.tree` files (treated exactly the same).
+Choice uses `.choice` or `.tree` files (treated exactly the same). Keep in mind that Choice is a file format that should be interpreted by other languages and therefore cannot be ran on its own without another language interpreting it.
 
 The most basic setup of a Choice file is like so:
 
