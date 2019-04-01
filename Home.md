@@ -1,1 +1,1 @@
-Structural language for representing choices in a tree structure.
+**Choice** - _Specialised file format for creating functional tree structures._
