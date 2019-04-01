@@ -1,0 +1,35 @@
+### Branch variables
+
+Within a branch we can add variables that are available to that branch and every branch iteratively within it.
+
+We can define variables using `~>`, not to be confused with `->` which is to define a branch.
+
+```
+1 -> "choice" ~ {
+2   ~> true;
+3   ~> [true, false, "string", 42];
+4   ~> {
+5     key: "value"
+6   };
+7 };
+```
+
+These variables can be defined in one of the three different ways shown in the code block above, but only one `~>` can exist per branch. 
+
+_These different ways of defining variables should be taken into consideration when reading the file, since programmatically a getter with **no parameters** would be used for the first method, a getter with **one integer parameter** for the second (representing an index), and a getter with **one string parameter** for the third (representing the key)._
+
+### Root variables
+
+The root of the Choice file can also have variables defined within it, although they can be accessed freely throughout the entire file.
+
+```
+=> {
+  ~> ["Some variables", 3.14f]
+};
+```
+
+To access them we use the `here` keyword in one of the three ways which depends on how your variables are defined within your root.
+* `~> true;` The keyword `here` directly translates to `true`.
+* `~> [true, 2];` Add an index indicator after the `here` keyword: `here[1]` would equal `2`.
+* `~> {name: "choice"};` Use the `.` to select a specific key. `here.name` would equal `"choice"`.
+
