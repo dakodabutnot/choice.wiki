@@ -1,1 +1,1 @@
-**Choice** - _Specialised file format for creating functional tree structures._
+**Choice** - _Specialised file format for defining functional tree structures._
