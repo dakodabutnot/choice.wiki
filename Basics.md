@@ -28,11 +28,12 @@ In the first example on line 2 we had the simplest example of a branch.
 
 `-> "choice", "Choice" ~ "Selected choice 1.";`
 
+* `->` - **Required**. Signifies the start of a branch.
 * `"choice"` - **Required**. The internal name of the branch. Should be **unique**. This can be used to specify a branch in the file.
     * `"Choice"` - **Optional**. Extra space for a human-readable display name. Must be separated by a comma from the internal name.
 * `~` - **Required**. Indicates the start of the 'return' section of the branch. Putting nothing after this, not even a semi colon, means that the branch returns nothing.
 * `"Selected choice 1."` - Example of a returned value, a string in this example.
-* `;` - **Required if** the branch returns something or has another branch coming off of it.
+* `;` - **Required** for all expressions except blank branches in selectors (covered later).
 
 In the first example, in plain English, we have a choice named `choice` with a display name of `Choice`, and when that branch is 'selected', we get the string value `"Selected choice 1."`.
 
