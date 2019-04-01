@@ -24,7 +24,7 @@ Your Choice file must start with `=>` and encase the contents with `{}` and end 
 3 };
 ```
 
-In the previous example on line 2 we had the simplest example of a branch.
+In the first example on line 2 we had the simplest example of a branch.
 
 `-> "choice", "Choice" ~ "Selected choice 1.";`
 
@@ -34,4 +34,4 @@ In the previous example on line 2 we had the simplest example of a branch.
 * `"Selected choice 1."` - Example of a returned value, a string in this example.
 * `;` - **Required if** the branch returns something or has another branch coming off of it.
 
-In the previous example, in plain English, we have a choice named `choice` with a display name of `Choice`, and when this branch is 'selected', we get the string value `"Selected choice 1."`.
+In the first example, in plain English, we have a choice named `choice` with a display name of `Choice`, and when that branch is 'selected', we get the string value `"Selected choice 1."`.
