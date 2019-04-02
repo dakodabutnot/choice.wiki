@@ -21,9 +21,6 @@ To access them we use the `here` keyword in one of the three ways which depends 
 * `~> [true, 2];` Add an index indicator after the `here` keyword: `here[1]` directly translates to `2`.
 * `~> {name: "choice"};` Use the `.` to select a specific key. `here.name` directly translates to `"choice"`.
 
-
-> _These different ways of defining variables should be taken into consideration when interpreting the file, since programmatically a getter with **no parameters** would be used for the first method, a getter with **one integer parameter** for the second (representing an index), and a getter with **one string parameter** for the third (representing the key)._
-
 ---
 
 ### Root variables
