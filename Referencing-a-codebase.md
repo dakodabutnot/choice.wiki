@@ -30,5 +30,3 @@ As an extension of referencing methods, variables can also be referenced with `#
   -> "someOtherChoice", "Some other choice" ~ 3;
 };
 ```
-
-> These variables should be referenced using a getter, similar to a method would be.
