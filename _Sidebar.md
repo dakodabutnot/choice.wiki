@@ -1,6 +1,7 @@
 ### **[Home](https://github.com/dakodabutnot/choice/wiki)**
 
 * [Branches](https://github.com/dakodabutnot/choice/wiki/Branches)
-    * [Branches within branches](https://github.com/dakodabutnot/choice/wiki/Branches-within-branches)
-    * [Variables in branches](https://github.com/dakodabutnot/choice/wiki/Variables)
-* [Methods](https://github.com/dakodabutnot/choice/wiki/Referencing-a-codebase)
+    * [Nested branches](https://github.com/dakodabutnot/choice/wiki/Nested-branches)
+    * [Variables](https://github.com/dakodabutnot/choice/wiki/Variables)
+* [Referencing](https://github.com/dakodabutnot/choice/wiki/Referencing)
+* [Selectors](https://github.com/dakodabutnot/choice/wiki/Selectors)
