@@ -1,5 +1,5 @@
 ### **[Home](https://github.com/dakodabutnot/choice/wiki)**
-***
+
 * [Branches](https://github.com/dakodabutnot/choice/wiki/Branches)
     * [Branches within branches](https://github.com/dakodabutnot/choice/wiki/Branches-within-branches)
     * [Variables in branches](https://github.com/dakodabutnot/choice/wiki/Variables)
