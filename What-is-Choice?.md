@@ -8,7 +8,7 @@ When talking to NPCs in games, there'll be a specific tree structure of dialog t
 
 ###### How do I use it?
 
-A text editor. We're gonna use `.choice` and `.tree` files because why not.
+A text editor. We're gonna use `.choice` and `.tree` files because why not. Oh and an interpreter that [isn't even written yet](https://github.com/dakodabutnot/java-choice).
 
 ###### Why can't you just use _BETTER THING_? Stop trying to reinvent the wheel. Are you aware _BETTER THING_ exists? This is useless; you clearly don't have a very good insight into the state of the industry, yada yada yada.
 
