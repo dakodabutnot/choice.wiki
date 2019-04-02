@@ -10,6 +10,8 @@ The most basic setup of a Choice file is like so:
 3 };
 ```
 
+All lines and multi-line statements should end in a semi colon `;`.
+
 ### Root
 Your Choice file must start with `=>` and encase the contents with `{}` and end with a `;`. Extra root parameters can also be set using string, boolean and/or number data types.
 
