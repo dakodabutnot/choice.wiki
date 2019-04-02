@@ -4,7 +4,7 @@ Honestly I don't really have a proper description of what I'm trying to do here,
 
 The point of this file format is to be able to define a user's journey through a kind of medium, and the idea came from dialog within video games, specifically text adventures or, I don't know, _Skyrim_.
 
-When talking to NPCs in games, there'll be a specific tree structure of dialog the user can navigate. Sometimes when you click on certain options, _things happen!_ **Magical things, wow!** I want to be able to extract that information and only **loosely** tie it to the codebase that reads it by letting the files define what the program should do. I have an idea of what to do and that might change, so **we'll see**.
+When talking to NPCs in games, there'll be a specific tree structure of dialog the user can navigate. Sometimes when you click on certain options, _things happen!_ **Magical things, wow!** I want to be able to extract that information and only **loosely** tie it to the codebase that reads it by letting the files define what the program should do, but not _how_ it should do those things. I have an idea of how to do this but that might change, so **we'll see**.
 
 ###### How do I use it?
 
