@@ -1,3 +1,5 @@
+This section talks about referencing specific data and functionality within the codebase that is interpreting the Choice file. Both methods and variables can be referenced, but they should ideally be done inflexibly and only so that the methods can be called or the variables can be accessed at _any time_. Methods should complete their functionality on objects that will _definitely_, and preferably _always_, exist.
+
 ### Methods
 
 When defining a branch in a choice file, normally you can return a specific value that can be used in some way. On top of this, or in place of this, you can indicate that you want a method to be called which is done like so.
@@ -13,8 +15,6 @@ When returning values _and_ calling a method within the same branch, the keyword
 Multiple methods can be called by separating each call with commas.
 
 `-> "method choice" ~ ["string", 1] -then-> #method1(param1), #method2, #method3(param1, param2);`
-
-> Methods may need to be referenced somewhere within the codebase that interprets the file; some form of registry that calls a method on a specific object. This shouldn't be done flexibly, but used for objects that you know are going to exist at all times, for example a `Player` object in a game or a `Window` in some kind of UI application.
 
 ---
 
