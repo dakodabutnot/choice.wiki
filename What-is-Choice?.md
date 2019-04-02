@@ -14,4 +14,4 @@ A text editor. We're gonna use `.choice` and `.tree` files because why not. Oh a
 
 Because I wanted to make my own thing for reasons and because it's a learning experience and if everyone had _just used_ what's already out there we wouldn't have languages pouring out of the Internet's proverbial earholes.
 
-_No but seriously, if there's a better thing let me know so I can ~~copy it~~ ascertain valuable information about their implementation._
+_No but seriously, if there's a better thing let me know so I can ~~copy it~~ ascertain valuable information regarding their implementation._
