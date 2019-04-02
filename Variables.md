@@ -1,6 +1,6 @@
 ### Branch variables
 
-Within a branch we can add variables that are easily available to statements that are direct descendants of the branch, but not any statements that are 2 levels deeper than the branch.
+Within a branch we can add variables that are easily available to statements that are direct descendants of the branch, but not any statements deeper than that.
 
 We can define variables using `~>`, not to be confused with `->` which is to define a branch.
 
