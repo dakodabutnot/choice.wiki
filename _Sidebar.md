@@ -1,4 +1,4 @@
-#### **[Home](https://github.com/dakodabutnot/choice/wiki)**
+### **[Home](https://github.com/dakodabutnot/choice/wiki)**
 ***
 * [Branches](https://github.com/dakodabutnot/choice/wiki/Branches)
     * [Branches within branches](https://github.com/dakodabutnot/choice/wiki/Branches-within-branches)
