@@ -12,8 +12,17 @@ Your Choice file must start with `=>` and encase the contents with `{}` and end 
 2   ...
 3 };
 ```
+
+However the interpreter wants to grab and assign these values, we don't care, but just make sure you stick to either **one single value** or **multiple values in an array** using `[]`.
+
 ### Decision branch
-In the first example on line 2 we had the simplest example of a decision branch.
+```
+1 => {
+2   -> "choice", "Choice" ~ "Selected choice 1.";
+3 };
+```
+
+In the above example on line 2 we have the simplest example of a decision branch.
 
 `-> "choice", "Choice" ~ "Selected choice 1.";`
 
@@ -24,11 +33,11 @@ In the first example on line 2 we had the simplest example of a decision branch.
 * `"Selected choice 1."` - Example of a returned value, a string in this example.
 * `;` - **Required** for all expressions except blank branches in selectors (covered later).
 
-In the first example, in plain English, we have a decision branch named `choice` with a display name of `Choice`, and when that branch is 'selected', we get the string value `"Selected choice 1."`.
+So in that example, in plain English, we have a decision branch named `choice` with a display name of `Choice`, and when that branch is 'selected', we get the string value `"Selected choice 1."`.
 
 ### Comments
 
-Comments can be made within the file using `//`.
+Comments can be made within the file using `//`. The interpreter hopefully won't be sneaky and read these.
 
 ```
 1 //A choice file (root branch)
