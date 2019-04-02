@@ -1,1 +1,1 @@
-> Take all programming advice with a pinch of salt.
+Take all programming advice with a pinch of salt.
