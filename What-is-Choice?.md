@@ -6,6 +6,10 @@ The point of this file format is to be able to define a user's journey through a
 
 When talking to NPCs in games, there'll be a specific tree structure of dialog the user can navigate. Sometimes when you click on certain options, _things happen!_ **Magical things, wow!** I want to be able to extract that information and only **loosely** tie it to the codebase that reads it by letting the files define what the program should do. I have an idea of what to do and that might change, so **we'll see**.
 
+###### How do I use it?
+
+A text editor. We're gonna use `.choice` and `.tree` files because why not.
+
 ###### Why can't you just use _BETTER THING_? Stop trying to reinvent the wheel. Are you aware _BETTER THING_ exists? This is useless; you clearly don't have a very good insight into the state of the industry, yada yada yada.
 
 Because I wanted to make my own thing for reasons and because it's a learning experience and if everyone had _just used_ what's already out there we wouldn't have languages pouring out of the Internet's proverbial earholes.
