@@ -20,13 +20,10 @@ Multiple methods can be called by separating each call with commas.
 
 ### Variables
 
-As an extension of referencing methods, variables can also be referenced with `#:`. If the variable is an object that has a method that returns a value, a `.` can be used to specify that method. 
+As an extension of referencing methods, variables can also be referenced with `#:`.
 
 ```
 -if(#:alive)-> {
   -> "someChoice", "Some choice" ~ 2;
-};
--if(#:player.isAlive)-> {
-  -> "someOtherChoice", "Some other choice" ~ 3;
 };
 ```
