@@ -14,7 +14,7 @@ Multiple methods can be called by separating each call with commas.
 
 `-> "method choice" ~ ["string", 1] -then-> #method1(param1), #method2, #method3(param1, param2);`
 
-> Methods need to be referenced somewhere within the codebase that interprets the file; some form of registry that calls a method on a specific object. This shouldn't be done flexibly, but used for objects that you know are going to exist at all times, for example a `Player` object in a game or a `Window` in some kind of UI application.
+> Methods may need to be referenced somewhere within the codebase that interprets the file; some form of registry that calls a method on a specific object. This shouldn't be done flexibly, but used for objects that you know are going to exist at all times, for example a `Player` object in a game or a `Window` in some kind of UI application.
 
 ---
 
