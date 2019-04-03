@@ -13,8 +13,6 @@ Your Choice file must start with `=>` and encase the contents with `{}` and end 
 3 };
 ```
 
-However the interpreter wants to grab and assign these values, we don't care, but just make sure you stick to either **one single value** or **multiple values in an array** using `[]`.
-
 ### Decision branch
 ```
 1 => {
