@@ -47,7 +47,7 @@ So instead of...
 
 ...which is a badly thought-out example but I hope you get the gist. I can honestly expect that I will probably ignore this advice myself, so go nuts.
 
-You can probably also nest Ifs within each other, which would be what you should do for when you really wanna do what I just advised you not to do above.
+You can probably also nest ifs within each other, which would be what you should do for when you really wanna do what I just advised you not to do above.
 
 ```
 -if(#:playerLevel > 25)-> {
