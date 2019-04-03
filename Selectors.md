@@ -23,7 +23,25 @@ An optional `else` branch is also available.
 };
 ```
 
-The limitation of this statement is that the boolean expressions that are evaluated should be kept as simple as possible. A single boolean variable reference or an equation is fine (`#:playerLevel > 5`, see [references](https://github.com/dakodabutnot/choice/wiki/Referencing#variables) for more information), but not massive equations that need to be resolved. That logic is better kept within the codebase.
+Be careful when it comes to evaluating the boolean expressions here, since complicated logic is probably best kept within the codebase. You shouldn't be using massive expressions full of boolean operators. If you want to do that, it makes much more sense to move that into a function in your codebase and give the method an appropriate name.
+
+So instead of...
+
+```
+-if(#:playerLevel > 25 && #:playerClass == "Thief" && #:thisNPC.respect > 400)-> {
+  ...
+};
+```
+
+...you could maybe do...
+
+```
+-if(#validForFinalQuest())-> {
+  ...
+};
+```
+
+...which is a badly thought-out example but I hope you get the gist.
 
 ### Switch
 
@@ -39,6 +57,4 @@ The syntax for a Switch statement is like so:
 };
 ```
 
-> See [referencing methods](https://github.com/dakodabutnot/choice/wiki/Referencing#methods) for information on the use of `#adminPanel` in this example.
-
-> At the moment I'm currently thinking that the Switch should only support enumerated types since I am writing the interpreter in Java, however that will change for other languages.
+See [referencing methods](https://github.com/dakodabutnot/choice/wiki/Referencing#methods) for information on the use of `#adminPanel` in this example.
