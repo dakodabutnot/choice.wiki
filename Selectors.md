@@ -2,7 +2,7 @@ Sometimes you might want to make a branch of your structure only accessible when
 
 ### If
 
-The syntax for an If statement is like so:
+The syntax for an `if` statement is like so:
 
 ```
 -if(condition)-> {
@@ -59,7 +59,7 @@ Just try and keep them simple.
 
 ### Switch
 
-The syntax for a Switch statement is like so:
+The syntax for a `switch` statement is like so:
 
 ```
 -switch(variable)-> {
@@ -71,4 +71,4 @@ The syntax for a Switch statement is like so:
 };
 ```
 
-See [referencing methods](https://github.com/dakodabutnot/choice/wiki/Referencing#methods) for information on the use of `#adminPanel` in this example.
+See [referencing methods](https://github.com/dakodabutnot/choice/wiki/Referencing#methods) for information on the use of `#adminPanel` in this example, and the use of `#:playerLevel` in the previous examples.
