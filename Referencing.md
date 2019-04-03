@@ -22,8 +22,6 @@ Multiple methods can be called by separating each call with commas.
 
 As an extension of referencing methods, variables can also be referenced with `#:`.
 
-```
--if(#:alive)-> {
-  -> "someChoice", "Some choice" ~ 2;
-};
-```
+`-> "someChoice", "Some choice" ~ #:someValue;`
+
+The above snippet would return a variable registered with the interpreter _to_ the interpreter, although I don't know why you'd want to do that but I guess the option's there.
