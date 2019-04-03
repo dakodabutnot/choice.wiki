@@ -71,4 +71,4 @@ The syntax for a `switch` statement is like so:
 };
 ```
 
-See [referencing methods](https://github.com/dakodabutnot/choice/wiki/Referencing#methods) for information on the use of `#adminPanel` in this example, and the use of `#:playerLevel` in the previous examples.
+See [referencing](https://github.com/dakodabutnot/choice/wiki/Referencing#methods) for information on the use of `#adminPanel` in this example, and the use of `#:playerLevel` in the previous examples.
