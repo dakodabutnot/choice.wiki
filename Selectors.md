@@ -77,4 +77,15 @@ The syntax for a `switch` statement is like so:
 
 If you don't know what a `switch` is, you might know what a `select` does in some other languages. If you don't know what either of those do, the statement will take the value of a specific variable. In Java it's common for that value to be an `Enum`, which can only have specific values. Anyway, the statement will pick the correct 'case' based on the value of the variable. In the example above, with the variable `something`, if `something` is equal to `case1`, then the `choice-1` branch will be returned from the switch. Only one branch can be returned from the switch, but you can provide as many cases as you want.
 
+If you want to specifically state that a certain case returns nothing, you can use the syntax below however it is not necessary and just serves as an FYI for someone who might read your file.
+
+```
+-switch(something)-> {
+  // returns a branch
+  case1 -> "choice-1" ~ [1];
+  // doesn't return a branch
+  case2 -> ~
+};
+```
+
 See [referencing](https://github.com/dakodabutnot/choice/wiki/Referencing#methods) for information on the use of `#adminPanel` in this example, and the use of `#:playerLevel` in the previous examples.
