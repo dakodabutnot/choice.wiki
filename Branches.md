@@ -29,7 +29,7 @@ In the above example on line 2 we have the simplest example of a decision branch
     * `"Choice"` - **Optional**. Extra space for a human-readable display name. Must be separated by a comma from the internal name.
 * `~` - **Required**. Indicates the start of the 'return' section of the decision branch. Putting nothing after this, not even a semi colon, means that the branch returns nothing.
 * `"Selected choice 1."` - Example of a returned value, a string in this example.
-* `;` - **Required** for all expressions except blank branches in selectors (covered later).
+* `;` - **Required** for all expressions except branches that return nothing and blank branches in switches (see [here](https://github.com/dakodabutnot/choice/wiki/Selectors#switch)).
 
 So in that example, in plain English, we have a decision branch named `choice` with a display name of `Choice`, and when that branch is 'selected', we get the string value `"Selected choice 1."`.
 
